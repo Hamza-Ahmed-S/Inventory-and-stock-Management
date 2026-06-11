@@ -66,8 +66,8 @@ A full-featured **Windows desktop application** for managing a trading business.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/inventory-management.git
-cd inventory-management
+git clone https://github.com/Hamza-Ahmed-S/Inventory-and-stock-Management.git
+cd Inventory-and-stock-Management
 
 # Install dependencies
 npm install
@@ -159,6 +159,18 @@ Change that one value to rebrand the app. To rename the product itself (window t
 
 ---
 
+## Author
+
+**Hamza Ahmed Siddiqui**
+GitHub: [@Hamza-Ahmed-S](https://github.com/Hamza-Ahmed-S)
+
+---
+
 ## License
 
-Open source — add a LICENSE file of your choice (e.g., MIT) before publishing.
+This project is licensed under the **GNU General Public License v3.0**.
+See the [LICENSE](LICENSE) file for full terms.
+
+In short: you are free to use, modify, and distribute this software, but any
+modified version you distribute must also be released under GPL v3 and include
+the source code.
